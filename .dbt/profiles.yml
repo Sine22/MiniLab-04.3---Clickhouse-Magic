@@ -1,0 +1,13 @@
+magic_shop:
+  target: dev
+  outputs:
+    dev:
+      type: clickhouse
+      host: localhost
+      port: 8123         # use 8124 if you remapped the port
+      user: hsuadmin
+      password: hsu123
+      secure: False
+      verify: False
+      schema: raw        # ClickHouse database where models will be built
+      threads: 4
